@@ -1,7 +1,7 @@
 {
-  "name": "course-auto-cli",
-  "version": "1.0.0",
-  "description": "在线英语课程（视听说类）自动化工具集：刷客观题、补口语与写作节点、按单元差异化补学习时长、出学情核对报告。站点地址等敏感信息全部走 config.json，不进仓库。",
+  "name": "tsinghua-english-course-skill",
+  "version": "1.0.1",
+  "description": "清华舍英语视听说刷课 skill：刷客观题、补口语与写作节点、按单元差异化补学习时长、出学情核对报告。站点地址等敏感信息全部走 config.json，不进仓库。",
   "keywords": ["english-course", "automation", "cli", "crawler", "zero-dependency"],
   "license": "MIT",
   "private": true,
