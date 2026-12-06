@@ -1,0 +1,36 @@
+{
+  "_readme": [
+    "复制本文件为 config.json，再把 <...> 占位符换成真实值。config.json 已被 .gitignore 挡住，不会进仓库。",
+    "也可以完全不建文件，改用环境变量：COURSE_API_BASE / COURSE_WEB_HOST / COURSE_LOGIN_URL / COURSE_AUTH_HEADER / COURSE_TOKEN_KEY / COURSE_PORT / COURSE_TOKEN_FILE",
+    "占位符里带尖括号的值会被当成“没填”，脚本会直接提示缺配置而不是乱请求。"
+  ],
+
+  "apiBase": "https://<API_HOST>/<API_PREFIX>",
+  "webHost": "https://<WEB_HOST>/",
+  "loginUrl": "https://<LOGIN_HOST>/?<APP_CODE_KEY>=<APP_CODE>&<ORIGIN_KEY>=<URL_ENCODED_ORIGIN>",
+  "authHeader": "<AUTH_HEADER_NAME>",
+  "tokenKey": "<LOCAL_STORAGE_TOKEN_KEY>",
+
+  "debugPort": 9222,
+  "tokenFile": ".course-auto/token.txt",
+  "courseId": "<填课程学习页 URL 里的课程 id>",
+
+  "solver": {
+    "shards": 3,
+    "wrongRounds": 4,
+    "contentTypeQuiz": 14,
+    "contentTypeMedia": [3, 4, 5, 12]
+  },
+
+  "timePlan": {
+    "targetTotalSeconds": 46400,
+    "batch": 8,
+    "maxTotalSeconds": 50400,
+    "_comment": "50400 = 14 小时；batch 越小超调越小，平台读数滞后时用 3~5"
+  },
+
+  "complete": {
+    "oralScore": 95,
+    "passes": 3
+  }
+}

@@ -1,0 +1,28 @@
+# 运行态数据（绝不提交）
+.course-auto/
+*.token
+token.txt
+token*.txt
+token-file*
+reports/
+*.log
+work/
+progress*.json
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 依赖（本项目零依赖，留个保险）
+node_modules/
+package-lock.json
+
+# 验证码临时图
+cap-*.png
+*.png
+
+# 本地配置
+config.json
+.env
